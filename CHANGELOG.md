@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.12] - 2026-12-08
+
+### Security
+
+- Update serde_json to 1.0.157 to fix three JSON deserialization advisories.
+- The lockfile already includes the patched url 2.5.9.
+
 ## [0.1.11] — 2026-11-09
 
 ### Security
